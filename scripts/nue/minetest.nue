@@ -1,0 +1,41 @@
+(enc "Block Types")
+(obe2 :wooden_blocks blocks_made_of_wood)
+(obe2 :dirt_blocks blocks_made_of_dirt)
+(obe2 :stone_blocks blocks_made_of_stone)
+
+(enc "Slab Types")
+(obe2 :wooden_slab slab_made_of_wood)
+(obe2 :dirt_slab slab_made_of_dirt)
+(obe2 :stone_slab slab_made_of_stone)
+
+(enc "One And Half Blocks")
+(obe2 :one_and_half_wooden_slab one_and_half_made_of_wood)
+(obe2 :one_and_half_dirt_slab one_and_half_made_of_dirt)
+(obe2 :one_and_half_stone_slab one_and_half_made_of_stone)
+
+(sca 7)
+
+(enc "Live Simulation Odds")
+(bytepre :one_and_half_stone_slab one_and_half_made_of_stone :stone_slab slab_made_of_stone :wooden_blocks blocks_made_of_wood)
+(dms 15)
+
+(bytepre :wooden_slab slab_made_of_wood :dirt_slab slab_made_of_dirt :stone_blocks blocks_made_of_stone)
+(dms 15)
+
+(bytepre :wooden_blocks blocks_made_of_wood :one_and_half_wooden_slab one_and_half_made_of_wood :stone_blocks blocks_made_of_stone)
+(dms 15)
+
+(bytepre :one_and_half_stone_slab one_and_half_made_of_stone :one_and_half_dirt_slab one_and_half_made_of_dirt :wooden_blocks blocks_made_of_wood)
+(dms 15)
+
+(bytepre :wooden_slab slab_made_of_wood :stone_slab slab_made_of_stone :dirt_slab slab_made_of_dirt)
+(dms 15)
+
+(bytepre :wooden_slab slab_made_of_wood :stone_blocks blocks_made_of_stone :two_dirt_blocks blocks_made_of_dirt)
+(dms 15)
+
+(bytepre :stone_slab slab_made_of_stone :dirt_slab slab_made_of_dirt :one_and_half_stone_slab one_and_half_made_of_stone)
+(dms 15)
+
+(bytepre :one_and_half_dirt_slab one_and_half_made_of_dirt :dirt_blocks blocks_made_of_dirt :one_and_half_wooden_slab one_and_half_made_of_wood)
+(dms 15)

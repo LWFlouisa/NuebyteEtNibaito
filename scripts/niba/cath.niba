@@ -1,0 +1,4 @@
+(cath :cats cats_are_the_cleanest_pets 0.75)
+(cath :dogs dogs_are_mans_best_friend 0.25)
+(cath :gerbils gerbils_dont_use_hamster_wheels 0.75)
+(cath :hamsters definitely_use_hamster_wheels 0.25)

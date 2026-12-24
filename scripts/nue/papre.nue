@@ -1,0 +1,23 @@
+(papre :one_and_half_stone_slab one_and_half_made_of_stone :stone_slab slab_made_of_stone :wooden_blocks blocks_made_of_wood)
+(slp 1)
+
+(papre :wooden_slab slab_made_of_wood :dirt_slab slab_made_of_dirt :stone_blocks blocks_made_of_stone)
+(slp 1)
+
+(papre :wooden_blocks blocks_made_of_wood :one_and_half_wooden_slab one_and_half_made_of_wood :stone_blocks blocks_made_of_stone)
+(slp 1)
+
+(papre :one_and_half_stone_slab one_and_half_made_of_stone :one_and_half_dirt_slab one_and_half_made_of_dirt :wooden_blocks blocks_made_of_wood)
+(slp 1)
+
+(papre :wooden_slab slab_made_of_wood :stone_slab slab_made_of_stone :dirt_slab slab_made_of_dirt)
+(slp 1)
+
+(papre :wooden_slab slab_made_of_wood :stone_blocks blocks_made_of_stone :two_dirt_blocks blocks_made_of_dirt)
+(slp 1)
+
+(papre :stone_slab slab_made_of_stone :dirt_slab slab_made_of_dirt :one_and_half_stone_slab one_and_half_made_of_stone)
+(slp 1)
+
+(papre :one_and_half_dirt_slab one_and_half_made_of_dirt :dirt_blocks blocks_made_of_dirt :one_and_half_wooden_slab one_and_half_made_of_wood)
+(slp 1)

@@ -1,0 +1,11 @@
+(obespon le_pomme_est_rouge mes_chienne_est_braun leau_est_froid je_veux_quelque_fromage)
+(snu 7)
+
+(obespon mes_chienne_est_braun leau_est_froid je_veux_quelque_fromage le_pomme_est_rouge)
+(snu 7)
+
+(obespon leau_est_froid je_veux_quelque_fromage le_pomme_est_rouge mes_chienne_est_braun)
+(snu 7)
+
+(obespon je_veux_quelque_fromage le_pomme_est_rouge mes_chienne_est_braun leau_est_froid)
+(snu 7)

@@ -1,0 +1,42 @@
+(enc "Dream Symbols")
+(obe2 :rainbow_elephant a_rainbow_elephant_anomaly)
+(obe2 :victorian_doll a_victorian_doll_anomaly)
+(obe2 :local_reality_zone a_portion_of_reality_isolated_from_other_areas)
+(obe2 :innocent_hour the_time_of_day_one_conducts_normal_activities)
+(obe2 :nightmare_hour the_time_of_day_one_investigates_nightmares)
+(obe2 :salamander_riding_goatman the_salamander_riding_goatman_that_ends_the_world)
+(obe2 :medusahoseki the_medusa_stone_that_freezes_the_world_trapping_heat_into_itself)
+
+(enc "Stealth Mechanics")
+(enc "Player Strategies)
+(obe2 :plure player_lures_the_enemy)
+(obe2 :pstun player_stuns_the_enemy)
+(obe2 :ptrap player_traps_the_enemy)
+
+(enc "Gribatomaton Strategies)
+(obe2 :glure gribatomaton_lures_the_enemy)
+(obe2 :gstun gribatomaton_stuns_the_enemy)
+(obe2 :gtrap gribatomaton_traps_the_enemy)
+
+(enc "Enemy Strategies)
+(obe2 :elure enemy_lures_the_player)
+(obe2 :estun enemy_stuns_the_player)
+(obe2 :etrap enemy_traps_the_player)
+
+(enc "Combat Mechanics")
+(enc "Player Strategies)
+(obe2 :pepee player_stabs_the_enemy)
+(obe2 :pishi player_stones_the_enemy)
+(obe2 :pbache player_bludgeons_the_enemy)
+
+(enc "Gribatomaton Strategies)
+(obe2 :gepee gribatomaton_stabs_the_enemy)
+(obe2 :gishi gribatomaton_stones_the_enemy)
+(obe2 :gbache gribatomaton_bludgeons_the_enemy)
+
+(enc "Enemy Strategies)
+(obe2 :eepee enemy_stabs_the_player)
+(obe2 :eishi enemy_stones_the_player)
+(obe2 :ebache enemy_traps_the_player)
+
+(sca 7)

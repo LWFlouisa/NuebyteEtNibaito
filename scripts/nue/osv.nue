@@ -1,0 +1,7 @@
+(enc "Sparkie And Spot"
+(obf dog( sparkie, barks ))
+(suf spot( dog, yips ))
+
+(enc "Spot And Sparkie")
+(obf dog( spot, barks ))
+(vof barks( dog, sparkie ))

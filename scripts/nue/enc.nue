@@ -1,0 +1,28 @@
+# Stealth Mechanics
+(enc "Stealth Mechanics")
+(bytepre :lure lures_the_enemy :stun stuns_the_monster :trap traps_the_monster)
+(dms 7)
+
+# Direct Combat Mechanics
+(enc "Combat Mechanics")
+(bytepre :epee stab_with_the_epee :ishi throw_a_stone :bache use_a_shield_or_trap)
+(dms 7)
+
+# Pirate Behaviours
+(enc "Pirate Mechanics")
+(bytepre :rum drink_some_rum :chant ho_ho_ho :set_sail set_sail_with_fourty_thieves)
+(dms 7)
+
+# Footware
+(enc "Footware Mechanics")
+(bytepre :boots leather_boots :wooden_shoes wooden_shoes :birkenstocks birkenstocks)
+(dms 7)
+
+# Form Factor
+(enc "Form Factor")
+(bytepre :robot_dog robot_dire_wolf_design :berger_guillotine a_guillotine_made_in_1871 :catapult a_roman_catepult_relying_on_gravity)
+(dms 7)
+
+# Tile Prediction
+(enc "Tile Prediction")
+(bytepre :wooden_slab a_slab_made_out_of_wood :stone_brick_slab a_slab_made_out_of_stone_brick :baked_sand a_block_made_out_of_baked_sand)

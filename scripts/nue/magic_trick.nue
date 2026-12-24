@@ -1,0 +1,12 @@
+# Do magic tricks with animal types
+(enc "Present Optical Illussions")
+(spon red_tiger black_bear yellow_panda green_lizard)
+(spon black_bear yellow_panda green_lizard red_tiger)
+(spon yellow_panda green_lizard red_tiger black_bear)
+(spon green_lizard red_tiger black_bear yellow_panda)
+# Append Optical Illussions To Obelisk
+(enc "Append Optical Illussion Components")
+(obe2 :rtiger a_red_tiger)
+(obe2 :bbear a_black_bear)
+(obe2 :ypand a_yellow_panda)
+(obe2 :gliz a_green_lizard)

@@ -1,0 +1,24 @@
+# Session 1
+(obebyte :ebache enemy_traps_the_player :pishi player_stones_the_enemy :glure gribatomaton_lures_the_enemy 7)
+(obebyte :etrap enemy_traps_the_player :eepee enemy_stabs_the_player :gstun gribatomaton_stuns_the_enemy 7)
+(obebyte :ptrap player_traps_the_enemy :pstun player_stuns_the_enemy :eishi enemy_stones_the_player 7)
+(obebyte :gtrap gribatomaton_traps_the_enemy :gishi gribatomaton_stones_the_enemy :plure player_lures_the_enemy 7)
+(obebyte :elure enemy_lures_the_player :estun enemy_stuns_the_player :pbache player_bludgeons_the_enemy 7)
+(obebyte :pepee player_stabs_the_enemy :gepee gribatomaton_stabs_the_enemy :gbache gribatomaton_bludgeons_the_enemy 7)
+
+# Session 2
+(obebyte :ebache enemy_traps_the_player :ptrap player_traps_the_enemy :pstun player_stuns_the_enemy 7)
+(obebyte :etrap enemy_traps_the_player :gstun gribatomaton_stuns_the_enemy :estun enemy_stuns_the_player 7)
+(obebyte :glure gribatomaton_lures_the_enemy :ptrap player_traps_the_enemy :eepee enemy_stabs_the_player 7)
+(obebyte :gstun gribatomaton_stuns_the_enemy :estun enemy_stuns_the_player :plure player_lures_the_enemy 7)
+(obebyte :pepee player_stabs_the_enemy :pstun player_stuns_the_enemy :gepee gribatomaton_stabs_the_enemy 7)
+(obebyte :gbache gribatomaton_bludgeons_the_enemy :gtrap gribatomaton_traps_the_enemy :gishi gribatomaton_stones_the_enemy 7)
+(obebyte :gishi gribatomaton_stones_the_enemy :gtrap gribatomaton_traps_the_enemy :pbache player_bludgeons_the_enemy 7)
+(obebyte :eepee enemy_stabs_the_player :eishi enemy_stones_the_player :eishi enemy_stones_the_player 7)
+(obebyte :etrap enemy_traps_the_player :elure enemy_lures_the_player :ebache enemy_traps_the_player 7)
+(obebyte :plure player_lures_the_enemy :glure gribatomaton_lures_the_enemy :gepee gribatomaton_stabs_the_enemy 7)
+(obebyte :elure enemy_lures_the_player :pbache player_bludgeons_the_enemy :pishi player_stones_the_enemy 7)
+(obebyte :pishi player_stones_the_enemy :pepee player_stabs_the_enemy :gbache gribatomaton_bludgeons_the_enemy 7)
+
+# Optimize Stack
+(snu 7)

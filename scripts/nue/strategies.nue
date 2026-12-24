@@ -1,0 +1,33 @@
+(enc "Stealth Mechanics")
+(enc "Player Strategies)
+(obe2 :plure player_lures_the_enemy)
+(obe2 :pstun player_stuns_the_enemy)
+(obe2 :ptrap player_traps_the_enemy)
+
+(enc "Gribatomaton Strategies)
+(obe2 :glure gribatomaton_lures_the_enemy)
+(obe2 :gstun gribatomaton_stuns_the_enemy)
+(obe2 :gtrap gribatomaton_traps_the_enemy)
+
+(enc "Enemy Strategies)
+(obe2 :elure enemy_lures_the_player)
+(obe2 :estun enemy_stuns_the_player)
+(obe2 :etrap enemy_traps_the_player)
+
+(enc "Combat Mechanics")
+(enc "Player Strategies)
+(obe2 :pepee player_stabs_the_enemy)
+(obe2 :pishi player_stones_the_enemy)
+(obe2 :pbache player_bludgeons_the_enemy)
+
+(enc "Gribatomaton Strategies)
+(obe2 :gepee gribatomaton_stabs_the_enemy)
+(obe2 :gishi gribatomaton_stones_the_enemy)
+(obe2 :gbache gribatomaton_bludgeons_the_enemy)
+
+(enc "Enemy Strategies)
+(obe2 :eepee enemy_stabs_the_player)
+(obe2 :eishi enemy_stones_the_player)
+(obe2 :ebache enemy_traps_the_player)
+
+(sca )

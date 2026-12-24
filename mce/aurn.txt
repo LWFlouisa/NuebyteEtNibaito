@@ -1,0 +1,3 @@
+(nema le_pomme le_banane le_citrone)
+(nema le_banane le_citrone le_pomme)
+(nema le_citrone le_pomme le_banane)

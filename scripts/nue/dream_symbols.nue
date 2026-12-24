@@ -1,0 +1,61 @@
+# (obe2 :rainbow_elephant a_rainbow_elephant_anomaly)
+# (obe2 :victorian_doll a_victorian_doll_anomaly)
+# (obe2 :local_reality_zone a_portion_of_reality_isolated_from_other_areas)
+# (obe2 :innocent_hour the_time_of_day_one_conducts_normal_activities)
+# (obe2 :nightmare_hour the_time_of_day_one_investigates_nightmares)
+# (obe2 :salamander_riding_goatman the_salamander_riding_goatman_that_ends_the_world)
+# (obe2 :medusahoseki the_medusa_stone_that_freezes_the_world_trapping_heat_into_itself)
+
+(enc "Session One")
+(bytepre :local_reality_zone a_portion_of_reality_isolated_from_other_areas :victorian_doll a_victorian_doll_anomaly :rainbow_elephant a_rainbow_elephant_anomaly)
+(dms 7)
+
+(bytepre :rainbow_elephant a_rainbow_elephant_anomaly :victorian_doll a_victorian_doll_anomaly :local_reality_zone a_portion_of_reality_isolated_from_other_areas)
+(dms 7)
+
+(bytepre :local_reality_zone a_portion_of_reality_isolated_from_other_areas :rainbow_elephant a_rainbow_elephant_anomaly :rainbow_elephant a_rainbow_elephant_anomaly)
+(dms 7)
+
+(bytepre :victorian_doll a_victorian_doll_anomaly :victorian_doll a_victorian_doll_anomaly :local_reality_zone a_portion_of_reality_isolated_from_other_areas)
+(dms 7)
+
+(bytepre :medusahoseki the_medusa_stone_that_freezes_the_world_trapping_heat_into_itself :rainbow_elephant a_rainbow_elephant_anomaly :victorian_doll a_victorian_doll_anomaly)
+(dms 7)
+
+(bytepre :nightmare_hour the_time_of_day_one_investigates_nightmares :innocent_hour the_time_of_day_one_conducts_normal_activities :salamander_riding_goatman the_salamander_riding_goatman_that_ends_the_world)
+(dms 7)
+
+(bytepre :salamander_riding_goatman the_salamander_riding_goatman_that_ends_the_world :medusahoseki the_medusa_stone_that_freezes_the_world_trapping_heat_into_itself :local_reality_zone a_portion_of_reality_isolated_from_other_areas)
+(dms 7)
+
+(enc "Session Two")
+(bytepre :nightmare_hour the_time_of_day_one_investigates_nightmares :rainbow_elephant a_rainbow_elephant_anomaly :innocent_hour the_time_of_day_one_conducts_normal_activities)
+(dms 7)
+
+(bytepre :victorian_doll a_victorian_doll_anomaly :salamander_riding_goatman the_salamander_riding_goatman_that_ends_the_world :rainbow_elephant a_rainbow_elephant_anomaly)
+(dms 7)
+
+(bytepre :nightmare_hour the_time_of_day_one_investigates_nightmares :victorian_doll a_victorian_doll_anomaly :innocent_hour the_time_of_day_one_conducts_normal_activities)
+(dms 7)
+
+(enc "Session Three")
+(bytepre :medusahoseki the_medusa_stone_that_freezes_the_world_trapping_heat_into_itself :two_salamander_riding_goatman two_salamander_riding_goatmen_that_ends_the_world :local_reality_zone a_portion_of_reality_isolated_from_other_areas)
+(dms 7)
+
+(bytepre :innocent_hour the_time_of_day_one_conducts_normal_activities :two_nightmare_hours two_times_of_day_one_investigates_nightmares :rainbow_elephant a_rainbow_elephant_anomaly)
+(dms 7)
+
+(bytepre :anos_medusahosekos two_medusa_stones_that_freezes_the_world_trapping_heat_into_itself :three_victorian_dolls three_victorian_doll_anomalies :local_reality_zone a_portion_of_reality_isolated_from_other_areas)
+(dms 7)
+
+(bytepre :rainbow_elephant a_rainbow_elephant_anomaly :innocent_hour the_time_of_day_one_conducts_normal_activities :nightmare_hour the_time_of_day_one_investigates_nightmares)
+(dms 7)
+
+(bytepre :victorian_doll a_victorian_doll_anomaly :rainbow_elephant a_rainbow_elephant_anomaly :salamander_riding_goatman the_salamander_riding_goatman_that_ends_the_world)
+(dms 7)
+
+(bytepre :innocent_hour the_time_of_day_one_conducts_normal_activities :rainbow_elephant a_rainbow_elephant_anomaly :medusahoseki the_medusa_stone_that_freezes_the_world_trapping_heat_into_itself)
+(dms 7)
+
+(bytepre :nightmare_hour the_time_of_day_one_investigates_nightmares :two_local_reality_zones two_local_reality_zones_isolated_from_other_areas :innocent_hour the_time_of_day_one_conducts_normal_activities)
+(dms 7)

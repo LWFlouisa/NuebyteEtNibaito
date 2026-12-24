@@ -1,0 +1,7 @@
+#!/usr/bin/env sh
+
+nibaito() {
+  local script=$1
+
+  ./nibaito "$script"
+}
